@@ -56,3 +56,36 @@ The purpose of Then steps is to observe outcomes. The observations should be rel
 Verify that something related to the Given+When is (or is not) in the output
 Check that some external system has received the expected message (was an email with specific content successfully sent?)
 
+##### Background
+Backgrounds allow you to add some context to all scenarios in a single feature. A Background is like an untitled scenario, containing a number of steps. The difference is when it is run: the background is run before each of your scenarios but after your BeforeScenario hooks.
+
+##### Scenario outlines
+Copying and pasting scenarios to use different values can quickly become tedious and repetitive
+```
+Scenario: Eat 5 out of 12
+  Given there are 12 cucumbers
+  When I eat 5 cucumbers
+  Then I should have 7 cucumbers
+
+Scenario: Eat 5 out of 20
+  Given there are 20 cucumbers
+  When I eat 5 cucumbers
+  Then I should have 15 cucumbers
+```
+
+Scenario Outlines allow us to more concisely express these examples through the use of a template with placeholders:
+
+```
+Scenario Outline: Eating
+  Given there are <start> cucumbers
+  When I eat <eat> cucumbers
+  Then I should have <left> cucumbers
+
+  Examples:
+    | start | eat | left |
+    |  12   |  5  |  7   |
+    |  20   |  5  |  15  |
+```
+
+
+
