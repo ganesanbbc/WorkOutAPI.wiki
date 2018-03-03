@@ -7,7 +7,13 @@
  4. Logout
 
 ## Technical Stack 
-
-## Design Pattern
-
-## Environment 
+ 1. Spring Boot, Spring Web MVC, Spring Security, Spring Caching
+ 2. Spring ORM with Hibernate
+ 3. log4j 
+ 4. JUnit
+ 5. Angular JS 2 + (HTML,CSS, TypeScript) on angular CLI
+ 6. Angular Testing
+ 7. Repo : GitHub
+ 8. CI/CD : Jenkins
+ 9. Docker
+ 
