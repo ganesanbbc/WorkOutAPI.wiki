@@ -1,4 +1,4 @@
-##Business Requirement 
+## Business Requirement 
  1. User Registration and Loging
  2. Each user once logs in can define his own
 	workout wid,title,amountOfCalPerUnittime,UnitTime	
@@ -6,8 +6,8 @@
 		3.1 we need to comput the duratona nd calsBurnt
  4. Logout
 
-##Technical Stack 
+## Technical Stack 
 
-##Design Pattern
+## Design Pattern
 
-##Environment 
+## Environment 
