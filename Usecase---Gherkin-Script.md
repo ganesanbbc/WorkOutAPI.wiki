@@ -10,7 +10,7 @@ Gherkin is a Business Readable, Domain Specific Language created especially for 
 #### Syntax
 Gherkin is a line-oriented language that uses indentation to define a structure.
 
-Sample 
+Structure 
 ```
 Feature: Some terse yet descriptive text of what is desired
   In order to realize a named business value
